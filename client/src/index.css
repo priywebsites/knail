@@ -25,20 +25,20 @@
   --radius: 0.5rem;
 
   /* Premium Barbershop Colors */
-  --premium-black: hsl(0, 0%, 10%);
-  --luxury-gray: hsl(0, 0%, 98%);
-  --soft-gray: hsl(0, 0%, 96%);
-  --light-gray: hsl(0, 0%, 99%);
+  --premium-black: hsl(0, 0%, 8%);
+  --luxury-gray: hsl(0, 0%, 99%);
+  --soft-gray: hsl(0, 0%, 97%);
+  --light-gray: hsl(0, 0%, 100%);
   --pure-white: hsl(0, 0%, 100%);
-  --accent-red: hsl(0, 65%, 50%);
-  --bright-red: hsl(0, 70%, 60%);
-  --accent-blue: hsl(220, 65%, 50%);
-  --bright-blue: hsl(220, 70%, 60%);
-  --steel-gray: hsl(210, 20%, 30%);
-  --silver-gray: hsl(0, 0%, 50%);
-  --charcoal: hsl(0, 0%, 25%);
-  --text-dark: hsl(0, 0%, 15%);
-  --text-light: hsl(0, 0%, 35%);
+  --accent-red: hsl(0, 70%, 55%);
+  --bright-red: hsl(0, 75%, 65%);
+  --accent-blue: hsl(220, 70%, 55%);
+  --bright-blue: hsl(220, 75%, 65%);
+  --steel-gray: hsl(210, 25%, 25%);
+  --silver-gray: hsl(0, 0%, 45%);
+  --charcoal: hsl(0, 0%, 20%);
+  --text-dark: hsl(0, 0%, 10%);
+  --text-light: hsl(0, 0%, 30%);
 }
 
 .dark {

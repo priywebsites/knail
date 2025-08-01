@@ -10,7 +10,7 @@ export default function HeroSection() {
   };
 
   return (
-    <section id="hero" className="relative min-h-screen flex items-center justify-center bg-gradient-to-br from-pure-white via-pure-white to-luxury-gray overflow-hidden">
+    <section id="hero" className="relative min-h-screen flex items-center justify-center bg-gradient-to-br from-pure-white via-light-gray to-pure-white overflow-hidden">
       {/* Animated Background Elements */}
       <div className="absolute inset-0">
         <motion.div 
@@ -55,7 +55,7 @@ export default function HeroSection() {
           >
             <span className="accent-shine text-shimmer">KING</span>
             <br />
-            <span className="text-text-dark wave-effect">BARBER SHOP</span>
+            <span className="text-text-dark wave-effect">BARBERSHOP & NAILS</span>
           </motion.h1>
           
           <motion.p 

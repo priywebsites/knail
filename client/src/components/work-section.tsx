@@ -57,7 +57,7 @@ export default function WorkSection() {
         <div className="grid md:grid-cols-2 lg:grid-cols-2 gap-12">
           {workItems.map((item, index) => (
             <motion.div
-              key={item.title}
+              key={index}
               className="group relative cursor-pointer magnetic-pull wave-effect"
               initial={{ opacity: 0, y: 80, rotateX: -25, scale: 0.7 }}
               whileInView={{ opacity: 1, y: 0, rotateX: 0, scale: 1 }}
@@ -74,7 +74,7 @@ export default function WorkSection() {
               <motion.div className="overflow-hidden rounded-3xl shadow-2xl bg-gradient-to-br from-pure-white to-luxury-gray p-3">
                 <motion.img 
                   src={item.image} 
-                  alt={item.title}
+                  alt={`Work example ${index + 1}`}
                   className="w-full h-80 object-cover rounded-2xl transition-all duration-900 group-hover:scale-125 group-hover:brightness-110 group-hover:contrast-115"
                   onLoad={() => console.log("Image loaded successfully:", item.image)}
                   onError={() => console.log("Image failed to load:", item.image)}

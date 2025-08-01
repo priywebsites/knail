@@ -22,8 +22,8 @@ export default function Navigation() {
 
   return (
     <motion.nav 
-      className={`fixed top-0 w-full z-50 backdrop-blur-md border-b border-steel-gray/30 transition-all duration-300 ${
-        scrolled ? 'bg-premium-black/95' : 'bg-premium-black/70'
+      className={`fixed top-0 w-full z-50 backdrop-blur-md border-b border-steel-gray/20 transition-all duration-300 ${
+        scrolled ? 'bg-pure-white/95' : 'bg-pure-white/85'
       }`}
       initial={{ y: -100, opacity: 0 }}
       animate={{ y: 0, opacity: 1 }}
@@ -35,9 +35,12 @@ export default function Navigation() {
             className="flex-shrink-0"
             whileHover={{ scale: 1.05 }}
           >
-            <h1 className="text-2xl font-bold accent-shine cursor-pointer" onClick={() => scrollToSection('hero')}>
-              KING BARBER
-            </h1>
+            <div className="flex items-center space-x-3 cursor-pointer" onClick={() => scrollToSection('hero')}>
+              <img src="/logo.png" alt="King Barbershop" className="h-10 w-auto" />
+              <h1 className="text-2xl font-bold accent-shine">
+                KING BARBERSHOP
+              </h1>
+            </div>
           </motion.div>
           
           <div className="hidden md:block">
@@ -53,7 +56,7 @@ export default function Navigation() {
                 <motion.button
                   key={item.id}
                   onClick={() => scrollToSection(item.id)}
-                  className="hover:text-accent-red transition-colors duration-300 font-medium relative group"
+                  className="text-text-dark hover:text-accent-red transition-colors duration-300 font-medium relative group"
                   whileHover={{ y: -2 }}
                   whileTap={{ y: 0 }}
                 >
@@ -69,7 +72,7 @@ export default function Navigation() {
           
           <motion.a 
             href="tel:+14025021337" 
-            className="premium-gradient text-premium-black px-6 py-2 rounded-full font-semibold text-sm hover:shadow-lg transition-all duration-300"
+            className="bg-accent-red text-pure-white px-6 py-2 rounded-full font-semibold text-sm hover:shadow-lg hover:bg-bright-red transition-all duration-300"
             whileHover={{ scale: 1.05, y: -2 }}
             whileTap={{ scale: 0.95 }}
           >

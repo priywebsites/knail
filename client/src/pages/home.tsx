@@ -33,7 +33,7 @@ export default function Home() {
   }, []);
 
   return (
-    <div className="bg-premium-black text-white overflow-x-hidden">
+    <div className="bg-pure-white text-text-dark overflow-x-hidden">
       <Navigation />
       <HeroSection />
       <ServicesSection />
