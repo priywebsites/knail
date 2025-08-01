@@ -51,9 +51,12 @@ export default function ServicesSection() {
           transition={{ duration: 0.8 }}
           viewport={{ once: true }}
         >
-          <h2 className="text-4xl md:text-5xl font-bold mb-4">
-            Our <span className="gold-shine">Premium</span> Services
-          </h2>
+          <motion.h2 
+            className="text-4xl md:text-5xl font-bold mb-4 floating-element"
+            whileHover={{ scale: 1.02 }}
+          >
+            Our <span className="accent-shine">Premium</span> Services
+          </motion.h2>
           <p className="text-xl text-gray-300 max-w-2xl mx-auto">
             Experience excellence with our expertly crafted grooming services
           </p>
@@ -77,7 +80,7 @@ export default function ServicesSection() {
                 whileHover={{ scale: 1.05 }}
                 transition={{ duration: 0.3 }}
               />
-              <h3 className="text-2xl font-bold mb-4 text-luxury-gold">{service.name}</h3>
+              <h3 className="text-2xl font-bold mb-4 text-accent-red">{service.name}</h3>
               <p className="text-gray-300 mb-6">{service.description}</p>
               <div className="text-3xl font-bold mb-4">${service.price}</div>
             </motion.div>

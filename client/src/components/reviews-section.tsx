@@ -37,7 +37,7 @@ export default function ReviewsSection() {
           viewport={{ once: true }}
         >
           <h2 className="text-4xl md:text-5xl font-bold mb-4">
-            Client <span className="gold-shine">Reviews</span>
+            Client <span className="accent-shine">Reviews</span>
           </h2>
           <p className="text-xl text-gray-300 max-w-2xl mx-auto">
             See what our satisfied clients have to say about their experience
@@ -70,7 +70,7 @@ export default function ReviewsSection() {
                     transition={{ duration: 0.3, delay: index * 0.2 + 0.4 + i * 0.1 }}
                     viewport={{ once: true }}
                   >
-                    <Star className="w-5 h-5 text-luxury-gold fill-current" />
+                    <Star className="w-5 h-5 text-accent-red fill-current" />
                   </motion.div>
                 ))}
               </motion.div>
@@ -92,7 +92,7 @@ export default function ReviewsSection() {
                 transition={{ duration: 0.6, delay: index * 0.2 + 0.6 }}
                 viewport={{ once: true }}
               >
-                <div className="w-12 h-12 bg-luxury-gold rounded-full flex items-center justify-center text-premium-black font-bold mr-4">
+                <div className="w-12 h-12 bg-accent-red rounded-full flex items-center justify-center text-white font-bold mr-4">
                   {review.initial}
                 </div>
                 <div>

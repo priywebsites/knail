@@ -13,7 +13,7 @@ export default function Footer() {
           viewport={{ once: true }}
         >
           <motion.h3 
-            className="text-3xl font-bold gold-shine mb-4"
+            className="text-3xl font-bold accent-shine mb-4"
             whileHover={{ scale: 1.05 }}
           >
             KING BARBER SHOP & NAILS
@@ -38,7 +38,7 @@ export default function Footer() {
           >
             <motion.a 
               href="tel:+14025021337" 
-              className="text-luxury-gold hover:text-bright-gold transition-colors p-2"
+              className="text-accent-red hover:text-bright-red transition-colors p-2"
               whileHover={{ scale: 1.2, y: -2 }}
               whileTap={{ scale: 0.9 }}
             >
@@ -48,7 +48,7 @@ export default function Footer() {
               href="https://www.google.com/maps/place/King+Barber+Shop+%26+Nails/@41.2409948,-96.1455774,12z" 
               target="_blank" 
               rel="noopener noreferrer"
-              className="text-luxury-gold hover:text-bright-gold transition-colors p-2"
+              className="text-accent-blue hover:text-bright-blue transition-colors p-2"
               whileHover={{ scale: 1.2, y: -2 }}
               whileTap={{ scale: 0.9 }}
             >

@@ -14,7 +14,7 @@ export default function AboutSection() {
             viewport={{ once: true }}
           >
             <h2 className="text-4xl md:text-5xl font-bold mb-6">
-              About <span className="gold-shine">King Barber</span>
+              About <span className="accent-shine">King Barber</span>
             </h2>
             <p className="text-xl text-gray-300 mb-6">
               At King Barber Shop & Nails, we've been serving the Omaha community with premium grooming services that combine traditional craftsmanship with modern techniques.
@@ -34,21 +34,21 @@ export default function AboutSection() {
                 className="text-center"
                 whileHover={{ scale: 1.1 }}
               >
-                <div className="text-3xl font-bold text-luxury-gold">500+</div>
+                <div className="text-3xl font-bold text-accent-red">500+</div>
                 <div className="text-gray-400">Happy Clients</div>
               </motion.div>
               <motion.div 
                 className="text-center"
                 whileHover={{ scale: 1.1 }}
               >
-                <div className="text-3xl font-bold text-luxury-gold">5+</div>
+                <div className="text-3xl font-bold text-accent-blue">5+</div>
                 <div className="text-gray-400">Years Experience</div>
               </motion.div>
               <motion.div 
                 className="text-center"
                 whileHover={{ scale: 1.1 }}
               >
-                <div className="text-3xl font-bold text-luxury-gold">4.9</div>
+                <div className="text-3xl font-bold text-accent-red">4.9</div>
                 <div className="text-gray-400">Star Rating</div>
               </motion.div>
             </motion.div>
@@ -69,10 +69,11 @@ export default function AboutSection() {
               transition={{ duration: 0.3 }}
             />
             <motion.div 
-              className="absolute -bottom-6 -right-6 bg-luxury-gold text-premium-black p-6 rounded-3xl"
+              className="absolute -bottom-6 -right-6 bg-accent-red text-white p-6 rounded-3xl shadow-2xl"
               animate={{ 
                 scale: [1, 1.1, 1],
-                rotate: [0, 5, -5, 0]
+                rotate: [0, 5, -5, 0],
+                boxShadow: ["0 10px 25px rgba(220, 38, 127, 0.4)", "0 20px 40px rgba(220, 38, 127, 0.6)", "0 10px 25px rgba(220, 38, 127, 0.4)"]
               }}
               transition={{ 
                 duration: 4, 

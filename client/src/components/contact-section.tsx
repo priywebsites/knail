@@ -13,7 +13,7 @@ export default function ContactSection() {
           viewport={{ once: true }}
         >
           <h2 className="text-4xl md:text-5xl font-bold mb-4">
-            Find <span className="gold-shine">Us</span>
+            Find <span className="accent-shine">Us</span>
           </h2>
           <p className="text-xl text-gray-300 max-w-2xl mx-auto">
             Visit us at our premium location in Omaha
@@ -29,7 +29,7 @@ export default function ContactSection() {
             viewport={{ once: true }}
           >
             <div className="bg-soft-gray p-8 rounded-3xl">
-              <h3 className="text-2xl font-bold mb-6 text-luxury-gold">Contact Information</h3>
+              <h3 className="text-2xl font-bold mb-6 text-accent-red">Contact Information</h3>
               
               <div className="space-y-6">
                 <motion.div 
@@ -37,7 +37,7 @@ export default function ContactSection() {
                   whileHover={{ x: 10 }}
                   transition={{ duration: 0.2 }}
                 >
-                  <MapPin className="text-luxury-gold w-6 h-6 mr-4" />
+                  <MapPin className="text-accent-blue w-6 h-6 mr-4" />
                   <div>
                     <div className="font-semibold">Address</div>
                     <div className="text-gray-300">5105 Center St, Omaha, NE 68106</div>
@@ -49,12 +49,12 @@ export default function ContactSection() {
                   whileHover={{ x: 10 }}
                   transition={{ duration: 0.2 }}
                 >
-                  <Phone className="text-luxury-gold w-6 h-6 mr-4" />
+                  <Phone className="text-accent-red w-6 h-6 mr-4" />
                   <div>
                     <div className="font-semibold">Phone</div>
                     <a 
                       href="tel:+14025021337" 
-                      className="text-luxury-gold hover:text-bright-gold transition-colors"
+                      className="text-accent-red hover:text-bright-red transition-colors"
                     >
                       (402) 502-1337
                     </a>
@@ -66,7 +66,7 @@ export default function ContactSection() {
                   whileHover={{ x: 10 }}
                   transition={{ duration: 0.2 }}
                 >
-                  <Clock className="text-luxury-gold w-6 h-6 mr-4 mt-1" />
+                  <Clock className="text-accent-blue w-6 h-6 mr-4 mt-1" />
                   <div>
                     <div className="font-semibold mb-2">Hours</div>
                     <div className="text-gray-300 space-y-1">

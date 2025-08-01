@@ -34,7 +34,7 @@ export default function HeroSection() {
             animate={{ opacity: 1, scale: 1 }}
             transition={{ duration: 1, delay: 0.5 }}
           >
-            <span className="gold-shine">KING</span>
+            <span className="accent-shine">KING</span>
             <br />
             BARBER SHOP
           </motion.h1>
@@ -66,12 +66,16 @@ export default function HeroSection() {
             
             <motion.button 
               onClick={scrollToServices}
-              className="border-2 border-luxury-gold text-luxury-gold px-8 py-4 rounded-full font-semibold text-lg hover:bg-luxury-gold hover:text-premium-black transition-all duration-300 inline-flex items-center gap-2"
+              className="border-2 border-accent-blue text-accent-blue px-8 py-4 rounded-full font-semibold text-lg hover:bg-accent-blue hover:text-white transition-all duration-300 inline-flex items-center gap-2 relative overflow-hidden"
               whileHover={{ scale: 1.05, y: -2 }}
               whileTap={{ scale: 0.95 }}
             >
               <Calendar size={20} />
               View Services
+              <motion.div 
+                className="absolute inset-0 bg-accent-blue opacity-0 hover:opacity-10"
+                whileHover={{ opacity: 0.1 }}
+              />
             </motion.button>
           </motion.div>
         </motion.div>
@@ -83,7 +87,7 @@ export default function HeroSection() {
         transition={{ duration: 2, repeat: Infinity }}
         onClick={scrollToServices}
       >
-        <ChevronDown className="text-luxury-gold text-2xl" />
+        <ChevronDown className="text-accent-red text-2xl" />
       </motion.div>
     </section>
   );

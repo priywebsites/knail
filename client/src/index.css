@@ -29,10 +29,12 @@
   --luxury-gray: hsl(0, 0%, 10%);
   --soft-gray: hsl(0, 0%, 16%);
   --light-gray: hsl(0, 0%, 96%);
-  --accent-red: hsl(0, 74%, 42%);
-  --bright-red: hsl(0, 71%, 59%);
-  --luxury-gold: hsl(43, 74%, 53%);
-  --bright-gold: hsl(51, 100%, 50%);
+  --accent-red: hsl(0, 65%, 45%);
+  --bright-red: hsl(0, 70%, 55%);
+  --accent-blue: hsl(220, 70%, 50%);
+  --bright-blue: hsl(220, 80%, 60%);
+  --steel-gray: hsl(210, 15%, 25%);
+  --silver-gray: hsl(0, 0%, 75%);
 }
 
 .dark {
@@ -74,22 +76,46 @@
 
 @layer components {
   .premium-gradient {
-    background: linear-gradient(135deg, var(--luxury-gold), var(--bright-gold));
+    background: linear-gradient(135deg, var(--accent-red), var(--bright-red));
+  }
+
+  .blue-gradient {
+    background: linear-gradient(135deg, var(--accent-blue), var(--bright-blue));
   }
 
   .animated-gradient {
-    background: linear-gradient(-45deg, var(--premium-black), var(--luxury-gray), var(--soft-gray), var(--premium-black));
+    background: linear-gradient(-45deg, var(--premium-black), var(--luxury-gray), var(--steel-gray), var(--premium-black));
     background-size: 400% 400%;
     animation: gradientShift 8s ease infinite;
   }
 
-  .gold-shine {
-    background: linear-gradient(90deg, var(--luxury-gold), var(--bright-gold), var(--luxury-gold));
-    background-size: 200% 100%;
-    animation: goldShine 2s linear infinite;
+  .accent-shine {
+    background: linear-gradient(90deg, var(--accent-red), var(--bright-red), var(--accent-blue), var(--bright-blue));
+    background-size: 300% 100%;
+    animation: colorShine 3s linear infinite;
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
+  }
+
+  .floating-element {
+    animation: floatAdvanced 6s ease-in-out infinite;
+  }
+
+  .slide-in-left {
+    animation: slideInLeft 1s ease-out;
+  }
+
+  .slide-in-right {
+    animation: slideInRight 1s ease-out;
+  }
+
+  .fade-in-up {
+    animation: fadeInUp 0.8s ease-out;
+  }
+
+  .bounce-in {
+    animation: bounceIn 0.8s ease-out;
   }
 
   .service-card-hover {
@@ -135,12 +161,20 @@
     color: var(--bright-red);
   }
 
-  .text-luxury-gold {
-    color: var(--luxury-gold);
+  .text-accent-blue {
+    color: var(--accent-blue);
   }
 
-  .text-bright-gold {
-    color: var(--bright-gold);
+  .text-bright-blue {
+    color: var(--bright-blue);
+  }
+
+  .text-steel-gray {
+    color: var(--steel-gray);
+  }
+
+  .text-silver-gray {
+    color: var(--silver-gray);
   }
 
   .bg-premium-black {
@@ -167,20 +201,32 @@
     background-color: var(--bright-red);
   }
 
-  .bg-luxury-gold {
-    background-color: var(--luxury-gold);
+  .bg-accent-blue {
+    background-color: var(--accent-blue);
   }
 
-  .bg-bright-gold {
-    background-color: var(--bright-gold);
+  .bg-bright-blue {
+    background-color: var(--bright-blue);
+  }
+
+  .bg-steel-gray {
+    background-color: var(--steel-gray);
+  }
+
+  .bg-silver-gray {
+    background-color: var(--silver-gray);
   }
 
   .border-luxury-gray {
     border-color: var(--luxury-gray);
   }
 
-  .border-luxury-gold {
-    border-color: var(--luxury-gold);
+  .border-accent-red {
+    border-color: var(--accent-red);
+  }
+
+  .border-accent-blue {
+    border-color: var(--accent-blue);
   }
 }
 
@@ -190,9 +236,37 @@
   100% { background-position: 0% 50%; }
 }
 
-@keyframes goldShine {
-  0% { background-position: -200% center; }
-  100% { background-position: 200% center; }
+@keyframes colorShine {
+  0% { background-position: -300% center; }
+  100% { background-position: 300% center; }
+}
+
+@keyframes slideInLeft {
+  0% { transform: translateX(-100px); opacity: 0; }
+  100% { transform: translateX(0); opacity: 1; }
+}
+
+@keyframes slideInRight {
+  0% { transform: translateX(100px); opacity: 0; }
+  100% { transform: translateX(0); opacity: 1; }
+}
+
+@keyframes fadeInUp {
+  0% { transform: translateY(30px); opacity: 0; }
+  100% { transform: translateY(0); opacity: 1; }
+}
+
+@keyframes bounceIn {
+  0% { transform: scale(0.3); opacity: 0; }
+  50% { transform: scale(1.05); }
+  70% { transform: scale(0.9); }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+@keyframes floatAdvanced {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  33% { transform: translateY(-15px) rotate(-2deg); }
+  66% { transform: translateY(-10px) rotate(2deg); }
 }
 
 @keyframes float {

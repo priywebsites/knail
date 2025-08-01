@@ -35,7 +35,7 @@ export default function Navigation() {
             className="flex-shrink-0"
             whileHover={{ scale: 1.05 }}
           >
-            <h1 className="text-2xl font-bold gold-shine cursor-pointer" onClick={() => scrollToSection('hero')}>
+            <h1 className="text-2xl font-bold accent-shine cursor-pointer" onClick={() => scrollToSection('hero')}>
               KING BARBER
             </h1>
           </motion.div>
@@ -53,11 +53,15 @@ export default function Navigation() {
                 <motion.button
                   key={item.id}
                   onClick={() => scrollToSection(item.id)}
-                  className="hover:text-luxury-gold transition-colors duration-300 font-medium"
+                  className="hover:text-accent-red transition-colors duration-300 font-medium relative group"
                   whileHover={{ y: -2 }}
                   whileTap={{ y: 0 }}
                 >
                   {item.name}
+                  <motion.div 
+                    className="absolute bottom-0 left-0 w-0 h-0.5 bg-accent-red group-hover:w-full transition-all duration-300"
+                    whileHover={{ width: "100%" }}
+                  />
                 </motion.button>
               ))}
             </div>

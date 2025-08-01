@@ -2,28 +2,20 @@ import { motion } from "framer-motion";
 
 const workItems = [
   {
-    title: "Perfect Fade",
-    image: "https://images.unsplash.com/photo-1627889262957-c0bf6d3ddf77?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=400"
+    title: "Artistic Hair Design",
+    image: "/Screenshot 2025-08-01 at 12.49.36 PM_1754070844447.png"
   },
   {
-    title: "Designer Style",
-    image: "https://images.unsplash.com/photo-1599351431202-1e0f0137899a?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=400"
+    title: "Crown Fade Style", 
+    image: "/Screenshot 2025-08-01 at 12.50.01 PM_1754070844448.png"
   },
   {
-    title: "Beard Artistry",
-    image: "https://images.unsplash.com/photo-1503951914875-452162b0f3f1?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=400"
+    title: "Classic Professional Cut",
+    image: "/Screenshot 2025-08-01 at 12.50.31 PM_1754070844450.png"
   },
   {
-    title: "Skin Fade",
-    image: "https://images.unsplash.com/photo-1605497788044-5a32c7078486?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=400"
-  },
-  {
-    title: "Premium Cut",
-    image: "https://images.unsplash.com/photo-1621605815971-fbc98d665033?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=400"
-  },
-  {
-    title: "Precision Work",
-    image: "https://images.unsplash.com/photo-1560066984-138dadb4c035?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=400"
+    title: "Precision Neck Art",
+    image: "/Screenshot 2025-08-01 at 12.51.21 PM_1754070844450.png"
   }
 ];
 
@@ -38,41 +30,78 @@ export default function WorkSection() {
           transition={{ duration: 0.8 }}
           viewport={{ once: true }}
         >
-          <h2 className="text-4xl md:text-5xl font-bold mb-4">
-            Our <span className="gold-shine">Masterwork</span>
-          </h2>
-          <p className="text-xl text-gray-300 max-w-2xl mx-auto">
+          <motion.h2 
+            className="text-4xl md:text-5xl font-bold mb-4 floating-element"
+            whileHover={{ scale: 1.05 }}
+          >
+            Our <span className="accent-shine">Masterwork</span>
+          </motion.h2>
+          <motion.p 
+            className="text-xl text-gray-300 max-w-2xl mx-auto"
+            initial={{ opacity: 0, scale: 0.8 }}
+            whileInView={{ opacity: 1, scale: 1 }}
+            transition={{ duration: 1, delay: 0.3 }}
+            viewport={{ once: true }}
+          >
             Witness the artistry and precision in every cut and style
-          </p>
+          </motion.p>
         </motion.div>
 
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div className="grid md:grid-cols-2 lg:grid-cols-2 gap-8">
           {workItems.map((item, index) => (
             <motion.div
               key={item.title}
-              className="group relative overflow-hidden rounded-3xl gallery-item"
-              initial={{ opacity: 0, scale: 0.8 }}
-              whileInView={{ opacity: 1, scale: 1 }}
-              transition={{ duration: 0.6, delay: index * 0.1 }}
+              className="group relative overflow-hidden rounded-3xl gallery-item bg-steel-gray/20 backdrop-blur-sm border border-gray-800"
+              initial={{ opacity: 0, scale: 0.8, rotateY: -15 }}
+              whileInView={{ opacity: 1, scale: 1, rotateY: 0 }}
+              transition={{ duration: 0.8, delay: index * 0.2 }}
               viewport={{ once: true }}
-              whileHover={{ scale: 1.05 }}
+              whileHover={{ 
+                scale: 1.05, 
+                rotateY: 5,
+                boxShadow: "0 25px 50px rgba(220, 38, 127, 0.3)"
+              }}
             >
               <motion.img 
-                src={item.image} 
-                alt={item.title} 
-                className="w-full h-80 object-cover transition-transform duration-500 group-hover:scale-110"
+                src={item.image}
+                className="w-full h-96 object-cover transition-all duration-700 group-hover:scale-110 group-hover:brightness-110"
+                whileHover={{ filter: "contrast(1.1) saturate(1.2)" }}
               />
               <motion.div 
-                className="absolute inset-0 bg-gradient-to-t from-premium-black/80 to-transparent opacity-60 group-hover:opacity-40 transition-opacity duration-300"
+                className="absolute inset-0 bg-gradient-to-t from-premium-black via-transparent to-accent-red/20 opacity-40 group-hover:opacity-20 transition-opacity duration-500"
               />
               <motion.div 
-                className="absolute bottom-4 left-4"
-                initial={{ opacity: 0, x: -20 }}
-                whileInView={{ opacity: 1, x: 0 }}
-                transition={{ duration: 0.6, delay: index * 0.1 + 0.3 }}
+                className="absolute top-4 right-4 w-3 h-3 bg-accent-red rounded-full"
+                animate={{ 
+                  scale: [1, 1.5, 1],
+                  opacity: [0.7, 1, 0.7]
+                }}
+                transition={{ 
+                  duration: 2, 
+                  repeat: Infinity,
+                  delay: index * 0.5
+                }}
+              />
+              <motion.div 
+                className="absolute bottom-0 left-0 right-0 p-6 bg-gradient-to-t from-premium-black/90 to-transparent"
+                initial={{ opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.6, delay: index * 0.2 + 0.4 }}
                 viewport={{ once: true }}
               >
-                <h3 className="text-xl font-bold text-luxury-gold">{item.title}</h3>
+                <motion.h3 
+                  className="text-xl font-bold text-white mb-2"
+                  whileHover={{ x: 5 }}
+                >
+                  {item.title}
+                </motion.h3>
+                <motion.div 
+                  className="w-12 h-1 bg-accent-red"
+                  initial={{ width: 0 }}
+                  whileInView={{ width: 48 }}
+                  transition={{ duration: 0.8, delay: index * 0.2 + 0.6 }}
+                  viewport={{ once: true }}
+                />
               </motion.div>
             </motion.div>
           ))}
