@@ -48,12 +48,17 @@ export default function ReviewsSection() {
           {reviews.map((review, index) => (
             <motion.div
               key={review.name}
-              className="bg-soft-gray p-8 rounded-3xl"
-              initial={{ opacity: 0, y: 50 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.6, delay: index * 0.2 }}
+              className="bg-pure-white/10 backdrop-blur-sm p-8 rounded-3xl border border-steel-gray/30 glow-effect relative overflow-hidden"
+              initial={{ opacity: 0, y: 50, rotateX: -15 }}
+              whileInView={{ opacity: 1, y: 0, rotateX: 0 }}
+              transition={{ duration: 0.8, delay: index * 0.15 }}
               viewport={{ once: true }}
-              whileHover={{ scale: 1.05, y: -5 }}
+              whileHover={{ 
+                scale: 1.05, 
+                y: -8,
+                rotateX: 5,
+                boxShadow: "0 25px 50px rgba(255, 255, 255, 0.1)"
+              }}
             >
               <motion.div 
                 className="flex mb-4"

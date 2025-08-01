@@ -24,23 +24,30 @@ export default function WorkSection() {
     <section id="work" className="py-20 bg-premium-black">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <motion.div 
-          className="text-center mb-16 scroll-reveal"
+          className="text-center mb-16"
           initial={{ opacity: 0, y: 50 }}
           whileInView={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8 }}
           viewport={{ once: true }}
         >
           <motion.h2 
-            className="text-4xl md:text-5xl font-bold mb-4 floating-element"
-            whileHover={{ scale: 1.05 }}
+            className="text-4xl md:text-5xl font-bold mb-4 magnetic-hover glow-effect"
+            initial={{ opacity: 0, y: 30 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.8 }}
+            viewport={{ once: true }}
+            whileHover={{ 
+              scale: 1.05,
+              textShadow: "0 0 20px rgba(255, 255, 255, 0.5)"
+            }}
           >
-            Our <span className="accent-shine">Masterwork</span>
+            Our <span className="accent-shine text-wave">Masterwork</span>
           </motion.h2>
           <motion.p 
-            className="text-xl text-gray-300 max-w-2xl mx-auto"
-            initial={{ opacity: 0, scale: 0.8 }}
-            whileInView={{ opacity: 1, scale: 1 }}
-            transition={{ duration: 1, delay: 0.3 }}
+            className="text-xl text-silver-gray max-w-2xl mx-auto"
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.8, delay: 0.2 }}
             viewport={{ once: true }}
           >
             Witness the artistry and precision in every cut and style
@@ -66,6 +73,11 @@ export default function WorkSection() {
                 src={item.image}
                 className="w-full h-96 object-cover transition-all duration-700 group-hover:scale-110 group-hover:brightness-110"
                 whileHover={{ filter: "contrast(1.1) saturate(1.2)" }}
+                onError={(e) => {
+                  console.log("Image failed to load:", item.image);
+                  e.currentTarget.style.display = 'none';
+                }}
+                onLoad={() => console.log("Image loaded successfully:", item.image)}
               />
               <motion.div 
                 className="absolute inset-0 bg-gradient-to-t from-premium-black via-transparent to-accent-red/20 opacity-40 group-hover:opacity-20 transition-opacity duration-500"

@@ -62,11 +62,16 @@ export default function AboutSection() {
             viewport={{ once: true }}
           >
             <motion.img 
-              src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600" 
-              alt="King Barber Shop interior" 
-              className="rounded-3xl shadow-2xl animate-float"
+              src="/Screenshot 2025-08-01 at 12.58.03 PM_1754071305559.png" 
+              className="rounded-3xl shadow-2xl animate-float w-full h-auto object-cover"
               whileHover={{ scale: 1.02 }}
               transition={{ duration: 0.3 }}
+              onError={(e) => {
+                console.log("Team photo failed to load:", e.currentTarget.src);
+                // Try fallback image
+                e.currentTarget.src = "https://images.unsplash.com/photo-1585747860715-2ba37e788b70?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600";
+              }}
+              onLoad={() => console.log("Team photo loaded successfully")}
             />
             <motion.div 
               className="absolute -bottom-6 -right-6 bg-accent-red text-white p-6 rounded-3xl shadow-2xl"

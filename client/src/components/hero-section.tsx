@@ -10,23 +10,41 @@ export default function HeroSection() {
   };
 
   return (
-    <section id="hero" className="relative min-h-screen flex items-center justify-center animated-gradient">
-      <div className="absolute inset-0 bg-premium-black/50"></div>
-      
-      {/* Background Image */}
-      <div className="absolute inset-0 opacity-20">
-        <img 
-          src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&h=1080" 
-          alt="Luxury barbershop interior" 
-          className="w-full h-full object-cover"
+    <section id="hero" className="relative min-h-screen flex items-center justify-center hero-animated-bg overflow-hidden">
+      {/* Animated Background Elements */}
+      <div className="absolute inset-0">
+        <motion.div 
+          className="absolute top-10 left-10 w-32 h-32 bg-steel-gray/20 morphing-shape"
+          animate={{ 
+            x: [0, 100, 0], 
+            y: [0, 50, 0],
+            scale: [1, 1.2, 1]
+          }}
+          transition={{ duration: 15, repeat: Infinity, ease: "easeInOut" }}
+        />
+        <motion.div 
+          className="absolute bottom-20 right-20 w-24 h-24 bg-silver-gray/10 rounded-full pulse-glow"
+          animate={{ 
+            x: [0, -80, 0], 
+            y: [0, -30, 0]
+          }}
+          transition={{ duration: 12, repeat: Infinity, ease: "easeInOut" }}
+        />
+        <motion.div 
+          className="absolute top-1/2 left-1/4 w-16 h-16 bg-accent-red/20 rotate-float"
+          animate={{ 
+            rotate: [0, 360],
+            scale: [1, 1.3, 1]
+          }}
+          transition={{ duration: 20, repeat: Infinity, ease: "linear" }}
         />
       </div>
       
       <div className="relative z-10 text-center px-4 sm:px-6 lg:px-8">
         <motion.div
-          initial={{ opacity: 0, y: 50 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8, delay: 0.2 }}
+          initial={{ opacity: 0, y: 50, scale: 0.9 }}
+          animate={{ opacity: 1, y: 0, scale: 1 }}
+          transition={{ duration: 1.2, delay: 0.2, ease: "easeOut" }}
         >
           <motion.h1 
             className="text-5xl md:text-7xl font-bold mb-6"

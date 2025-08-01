@@ -28,7 +28,7 @@ export default function ContactSection() {
             transition={{ duration: 0.8 }}
             viewport={{ once: true }}
           >
-            <div className="bg-soft-gray p-8 rounded-3xl">
+            <div className="bg-pure-white/10 backdrop-blur-sm p-8 rounded-3xl border border-steel-gray/30 glow-effect">
               <h3 className="text-2xl font-bold mb-6 text-accent-red">Contact Information</h3>
               
               <div className="space-y-6">
