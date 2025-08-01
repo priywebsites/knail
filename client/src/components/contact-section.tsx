@@ -3,7 +3,7 @@ import { MapPin, Phone, Clock } from "lucide-react";
 
 export default function ContactSection() {
   return (
-    <section id="contact" className="py-20 bg-gradient-to-br from-pure-white via-light-gray to-pure-white">
+    <section id="contact" className="py-20 bg-gradient-to-bl from-luxury-gray via-pure-white to-soft-gray">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <motion.div 
           className="text-center mb-16 scroll-reveal"

@@ -42,7 +42,7 @@ const services = [
 
 export default function ServicesSection() {
   return (
-    <section id="services" className="py-20 bg-gradient-to-br from-pure-white via-luxury-gray to-pure-white">
+    <section id="services" className="py-20 bg-gradient-to-bl from-soft-gray via-pure-white to-luxury-gray">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <motion.div 
           className="text-center mb-16 scroll-reveal"

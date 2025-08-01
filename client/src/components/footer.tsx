@@ -3,7 +3,7 @@ import { Phone, MapPin } from "lucide-react";
 
 export default function Footer() {
   return (
-    <footer className="bg-gradient-to-br from-luxury-gray via-pure-white to-luxury-gray py-12 border-t border-silver-gray/30">
+    <footer className="bg-gradient-to-r from-soft-gray via-luxury-gray to-soft-gray py-12 border-t border-silver-gray/30">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <motion.div 
           className="text-center"
