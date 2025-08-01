@@ -21,7 +21,7 @@ const workItems = [
 
 export default function WorkSection() {
   return (
-    <section id="work" className="py-20 bg-gradient-to-tr from-luxury-gray via-soft-gray to-pure-white">
+    <section id="work" className="py-20 bg-gradient-to-tr from-medium-gray via-soft-gray to-luxury-gray">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <motion.div 
           className="text-center mb-16"
@@ -54,7 +54,7 @@ export default function WorkSection() {
           </motion.p>
         </motion.div>
 
-        <div className="grid md:grid-cols-2 lg:grid-cols-2 gap-12">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-12">
           {workItems.map((item, index) => (
             <motion.div
               key={index}

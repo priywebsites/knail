@@ -26,9 +26,10 @@
 
   /* Premium Barbershop Colors */
   --premium-black: hsl(0, 0%, 8%);
-  --luxury-gray: hsl(0, 0%, 99%);
-  --soft-gray: hsl(0, 0%, 97%);
-  --light-gray: hsl(0, 0%, 100%);
+  --luxury-gray: hsl(0, 0%, 96%);
+  --soft-gray: hsl(0, 0%, 92%);
+  --medium-gray: hsl(0, 0%, 88%);
+  --light-gray: hsl(0, 0%, 99%);
   --pure-white: hsl(0, 0%, 100%);
   --accent-red: hsl(0, 70%, 55%);
   --bright-red: hsl(0, 75%, 65%);
@@ -39,6 +40,8 @@
   --charcoal: hsl(0, 0%, 20%);
   --text-dark: hsl(0, 0%, 10%);
   --text-light: hsl(0, 0%, 30%);
+  --gold: hsl(45, 100%, 60%);
+  --bright-gold: hsl(45, 100%, 70%);
 }
 
 .dark {
@@ -472,6 +475,18 @@
   animation: text-shimmer 3s ease-in-out infinite;
   -webkit-background-clip: text;
   background-clip: text;
+}
+
+.text-gold {
+  color: var(--gold);
+}
+
+.from-gold {
+  --tw-gradient-from: var(--gold);
+}
+
+.to-bright-gold {
+  --tw-gradient-to: var(--bright-gold);
 }
 
 .slide-in-bounce {
