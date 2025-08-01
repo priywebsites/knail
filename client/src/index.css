@@ -25,20 +25,20 @@
   --radius: 0.5rem;
 
   /* Premium Barbershop Colors */
-  --premium-black: hsl(0, 0%, 15%);
-  --luxury-gray: hsl(0, 0%, 95%);
-  --soft-gray: hsl(0, 0%, 90%);
-  --light-gray: hsl(0, 0%, 98%);
+  --premium-black: hsl(0, 0%, 10%);
+  --luxury-gray: hsl(0, 0%, 98%);
+  --soft-gray: hsl(0, 0%, 96%);
+  --light-gray: hsl(0, 0%, 99%);
   --pure-white: hsl(0, 0%, 100%);
-  --accent-red: hsl(0, 55%, 45%);
-  --bright-red: hsl(0, 60%, 55%);
-  --accent-blue: hsl(220, 55%, 45%);
-  --bright-blue: hsl(220, 60%, 55%);
-  --steel-gray: hsl(210, 15%, 25%);
-  --silver-gray: hsl(0, 0%, 60%);
-  --charcoal: hsl(0, 0%, 30%);
-  --text-dark: hsl(0, 0%, 20%);
-  --text-light: hsl(0, 0%, 40%);
+  --accent-red: hsl(0, 65%, 50%);
+  --bright-red: hsl(0, 70%, 60%);
+  --accent-blue: hsl(220, 65%, 50%);
+  --bright-blue: hsl(220, 70%, 60%);
+  --steel-gray: hsl(210, 20%, 30%);
+  --silver-gray: hsl(0, 0%, 50%);
+  --charcoal: hsl(0, 0%, 25%);
+  --text-dark: hsl(0, 0%, 15%);
+  --text-light: hsl(0, 0%, 35%);
 }
 
 .dark {
@@ -430,6 +430,30 @@
   100% { background-position: 200% center; }
 }
 
+@keyframes slide-in-bounce {
+  0% { transform: translateX(-100%) scale(0.8); opacity: 0; }
+  60% { transform: translateX(10%) scale(1.05); opacity: 0.8; }
+  100% { transform: translateX(0%) scale(1); opacity: 1; }
+}
+
+@keyframes fade-scale {
+  0% { transform: scale(0.8); opacity: 0; }
+  50% { transform: scale(1.05); opacity: 0.7; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+@keyframes wave-effect {
+  0%, 100% { transform: translateY(0px) rotateZ(0deg); }
+  25% { transform: translateY(-8px) rotateZ(1deg); }
+  75% { transform: translateY(8px) rotateZ(-1deg); }
+}
+
+@keyframes magnetic-pull {
+  0% { transform: scale(1) rotate(0deg); }
+  50% { transform: scale(1.1) rotate(2deg); }
+  100% { transform: scale(1) rotate(0deg); }
+}
+
 .animate-float {
   animation: float 8s ease-in-out infinite;
 }
@@ -443,11 +467,27 @@
 }
 
 .text-shimmer {
-  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.8), transparent);
+  background: linear-gradient(90deg, transparent, rgba(0,0,0,0.4), transparent);
   background-size: 200% 100%;
   animation: text-shimmer 3s ease-in-out infinite;
   -webkit-background-clip: text;
   background-clip: text;
+}
+
+.slide-in-bounce {
+  animation: slide-in-bounce 1s ease-out;
+}
+
+.fade-scale {
+  animation: fade-scale 0.8s ease-out;
+}
+
+.wave-effect {
+  animation: wave-effect 4s ease-in-out infinite;
+}
+
+.magnetic-pull:hover {
+  animation: magnetic-pull 0.6s ease-in-out;
 }
 
 .scroll-reveal {

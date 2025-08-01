@@ -42,7 +42,7 @@ const services = [
 
 export default function ServicesSection() {
   return (
-    <section id="services" className="py-20 bg-gradient-to-b from-pure-white to-light-gray">
+    <section id="services" className="py-20 bg-gradient-to-br from-pure-white via-luxury-gray to-pure-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <motion.div 
           className="text-center mb-16 scroll-reveal"
@@ -68,15 +68,17 @@ export default function ServicesSection() {
             return (
               <motion.div
                 key={service.name}
-                className="service-card-hover bg-pure-white backdrop-blur-sm border border-steel-gray/20 rounded-3xl p-8 text-center relative overflow-hidden shadow-lg"
-                initial={{ opacity: 0, y: 50, rotateX: -15 }}
-                whileInView={{ opacity: 1, y: 0, rotateX: 0 }}
-                transition={{ duration: 0.8, delay: index * 0.15 }}
+                className="service-card-hover bg-gradient-to-br from-pure-white to-luxury-gray backdrop-blur-sm border border-steel-gray/10 rounded-3xl p-8 text-center relative overflow-hidden shadow-2xl magnetic-pull"
+                initial={{ opacity: 0, y: 80, rotateX: -25, scale: 0.8 }}
+                whileInView={{ opacity: 1, y: 0, rotateX: 0, scale: 1 }}
+                transition={{ duration: 1, delay: index * 0.1, ease: "easeOut" }}
                 viewport={{ once: true }}
                 whileHover={{ 
-                  y: -12, 
-                  rotateX: 5,
-                  boxShadow: "0 20px 40px rgba(255, 255, 255, 0.1)"
+                  y: -20, 
+                  rotateX: 8,
+                  rotateY: 5,
+                  scale: 1.05,
+                  boxShadow: "0 30px 60px rgba(0,0,0,0.08)"
                 }}
               >
                 <motion.div 

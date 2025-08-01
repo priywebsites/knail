@@ -3,7 +3,7 @@ import { Crown } from "lucide-react";
 
 export default function AboutSection() {
   return (
-    <section id="about" className="py-20 bg-gradient-to-b from-luxury-gray to-pure-white">
+    <section id="about" className="py-20 bg-gradient-to-br from-pure-white via-light-gray to-pure-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid lg:grid-cols-2 gap-16 items-center">
           <motion.div 

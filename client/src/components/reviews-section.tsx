@@ -27,7 +27,7 @@ const reviews = [
 
 export default function ReviewsSection() {
   return (
-    <section id="reviews" className="py-20 bg-gradient-to-b from-light-gray to-pure-white">
+    <section id="reviews" className="py-20 bg-gradient-to-br from-pure-white via-luxury-gray to-pure-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <motion.div 
           className="text-center mb-16 scroll-reveal"

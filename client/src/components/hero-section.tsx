@@ -10,7 +10,7 @@ export default function HeroSection() {
   };
 
   return (
-    <section id="hero" className="relative min-h-screen flex items-center justify-center bg-gradient-to-br from-pure-white via-luxury-gray to-soft-gray overflow-hidden">
+    <section id="hero" className="relative min-h-screen flex items-center justify-center bg-gradient-to-br from-pure-white via-pure-white to-luxury-gray overflow-hidden">
       {/* Animated Background Elements */}
       <div className="absolute inset-0">
         <motion.div 
@@ -47,14 +47,15 @@ export default function HeroSection() {
           transition={{ duration: 1.2, delay: 0.2, ease: "easeOut" }}
         >
           <motion.h1 
-            className="text-5xl md:text-7xl font-bold mb-6"
-            initial={{ opacity: 0, scale: 0.8 }}
-            animate={{ opacity: 1, scale: 1 }}
-            transition={{ duration: 1, delay: 0.5 }}
+            className="text-5xl md:text-7xl font-bold mb-6 slide-in-bounce"
+            initial={{ opacity: 0, scale: 0.8, rotateX: -15 }}
+            animate={{ opacity: 1, scale: 1, rotateX: 0 }}
+            transition={{ duration: 1.2, delay: 0.5, ease: "easeOut" }}
+            whileHover={{ scale: 1.02, rotateY: 2 }}
           >
-            <span className="accent-shine">KING</span>
+            <span className="accent-shine text-shimmer">KING</span>
             <br />
-            <span className="text-text-dark">BARBER SHOP</span>
+            <span className="text-text-dark wave-effect">BARBER SHOP</span>
           </motion.h1>
           
           <motion.p 
