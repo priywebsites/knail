@@ -3,7 +3,7 @@ import { MapPin, Phone, Clock } from "lucide-react";
 
 export default function ContactSection() {
   return (
-    <section id="contact" className="py-20 bg-luxury-gray">
+    <section id="contact" className="py-20 bg-gradient-to-b from-pure-white to-luxury-gray">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <motion.div 
           className="text-center mb-16 scroll-reveal"
@@ -15,7 +15,7 @@ export default function ContactSection() {
           <h2 className="text-4xl md:text-5xl font-bold mb-4">
             Find <span className="accent-shine">Us</span>
           </h2>
-          <p className="text-xl text-gray-300 max-w-2xl mx-auto">
+          <p className="text-xl text-text-light max-w-2xl mx-auto">
             Visit us at our premium location in Omaha
           </p>
         </motion.div>
@@ -28,8 +28,8 @@ export default function ContactSection() {
             transition={{ duration: 0.8 }}
             viewport={{ once: true }}
           >
-            <div className="bg-pure-white/10 backdrop-blur-sm p-8 rounded-3xl border border-steel-gray/30 glow-effect">
-              <h3 className="text-2xl font-bold mb-6 text-accent-red">Contact Information</h3>
+            <div className="bg-pure-white p-8 rounded-3xl border border-steel-gray/20 shadow-lg">
+              <h3 className="text-2xl font-bold mb-6 text-text-dark">Contact Information</h3>
               
               <div className="space-y-6">
                 <motion.div 
@@ -39,8 +39,8 @@ export default function ContactSection() {
                 >
                   <MapPin className="text-accent-blue w-6 h-6 mr-4" />
                   <div>
-                    <div className="font-semibold">Address</div>
-                    <div className="text-gray-300">5105 Center St, Omaha, NE 68106</div>
+                    <div className="font-semibold text-text-dark">Address</div>
+                    <div className="text-text-light">5105 Center St, Omaha, NE 68106</div>
                   </div>
                 </motion.div>
                 
@@ -51,7 +51,7 @@ export default function ContactSection() {
                 >
                   <Phone className="text-accent-red w-6 h-6 mr-4" />
                   <div>
-                    <div className="font-semibold">Phone</div>
+                    <div className="font-semibold text-text-dark">Phone</div>
                     <a 
                       href="tel:+14025021337" 
                       className="text-accent-red hover:text-bright-red transition-colors"
@@ -68,8 +68,8 @@ export default function ContactSection() {
                 >
                   <Clock className="text-accent-blue w-6 h-6 mr-4 mt-1" />
                   <div>
-                    <div className="font-semibold mb-2">Hours</div>
-                    <div className="text-gray-300 space-y-1">
+                    <div className="font-semibold text-text-dark mb-2">Hours</div>
+                    <div className="text-text-light space-y-1">
                       <div>Monday - Sunday</div>
                       <div>9:00 AM - 7:30 PM</div>
                     </div>

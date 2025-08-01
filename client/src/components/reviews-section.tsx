@@ -27,7 +27,7 @@ const reviews = [
 
 export default function ReviewsSection() {
   return (
-    <section id="reviews" className="py-20 bg-premium-black">
+    <section id="reviews" className="py-20 bg-gradient-to-b from-light-gray to-pure-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <motion.div 
           className="text-center mb-16 scroll-reveal"
@@ -39,7 +39,7 @@ export default function ReviewsSection() {
           <h2 className="text-4xl md:text-5xl font-bold mb-4">
             Client <span className="accent-shine">Reviews</span>
           </h2>
-          <p className="text-xl text-gray-300 max-w-2xl mx-auto">
+          <p className="text-xl text-text-light max-w-2xl mx-auto">
             See what our satisfied clients have to say about their experience
           </p>
         </motion.div>
@@ -48,7 +48,7 @@ export default function ReviewsSection() {
           {reviews.map((review, index) => (
             <motion.div
               key={review.name}
-              className="bg-pure-white/10 backdrop-blur-sm p-8 rounded-3xl border border-steel-gray/30 glow-effect relative overflow-hidden"
+              className="bg-pure-white p-8 rounded-3xl border border-steel-gray/20 shadow-lg relative overflow-hidden"
               initial={{ opacity: 0, y: 50, rotateX: -15 }}
               whileInView={{ opacity: 1, y: 0, rotateX: 0 }}
               transition={{ duration: 0.8, delay: index * 0.15 }}
@@ -81,7 +81,7 @@ export default function ReviewsSection() {
               </motion.div>
               
               <motion.p 
-                className="text-gray-300 mb-6"
+                className="text-text-light mb-6"
                 initial={{ opacity: 0 }}
                 whileInView={{ opacity: 1 }}
                 transition={{ duration: 0.6, delay: index * 0.2 + 0.5 }}
@@ -101,8 +101,8 @@ export default function ReviewsSection() {
                   {review.initial}
                 </div>
                 <div>
-                  <div className="font-semibold">{review.name}</div>
-                  <div className="text-gray-400 text-sm">{review.role}</div>
+                  <div className="font-semibold text-text-dark">{review.name}</div>
+                  <div className="text-text-light text-sm">{review.role}</div>
                 </div>
               </motion.div>
             </motion.div>

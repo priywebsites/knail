@@ -3,7 +3,7 @@ import { Crown } from "lucide-react";
 
 export default function AboutSection() {
   return (
-    <section id="about" className="py-20 bg-luxury-gray">
+    <section id="about" className="py-20 bg-gradient-to-b from-luxury-gray to-pure-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid lg:grid-cols-2 gap-16 items-center">
           <motion.div 
@@ -16,10 +16,10 @@ export default function AboutSection() {
             <h2 className="text-4xl md:text-5xl font-bold mb-6">
               About <span className="accent-shine">King Barber</span>
             </h2>
-            <p className="text-xl text-gray-300 mb-6">
+            <p className="text-xl text-text-light mb-6">
               At King Barber Shop & Nails, we've been serving the Omaha community with premium grooming services that combine traditional craftsmanship with modern techniques.
             </p>
-            <p className="text-lg text-gray-400 mb-8">
+            <p className="text-lg text-text-light mb-8">
               Our skilled barbers and nail technicians are dedicated to providing an exceptional experience, ensuring every client leaves looking and feeling their absolute best. We pride ourselves on attention to detail, premium products, and personalized service.
             </p>
             
@@ -35,21 +35,21 @@ export default function AboutSection() {
                 whileHover={{ scale: 1.1 }}
               >
                 <div className="text-3xl font-bold text-accent-red">500+</div>
-                <div className="text-gray-400">Happy Clients</div>
+                <div className="text-text-light">Happy Clients</div>
               </motion.div>
               <motion.div 
                 className="text-center"
                 whileHover={{ scale: 1.1 }}
               >
                 <div className="text-3xl font-bold text-accent-blue">5+</div>
-                <div className="text-gray-400">Years Experience</div>
+                <div className="text-text-light">Years Experience</div>
               </motion.div>
               <motion.div 
                 className="text-center"
                 whileHover={{ scale: 1.1 }}
               >
                 <div className="text-3xl font-bold text-accent-red">4.9</div>
-                <div className="text-gray-400">Star Rating</div>
+                <div className="text-text-light">Star Rating</div>
               </motion.div>
             </motion.div>
           </motion.div>
@@ -62,14 +62,13 @@ export default function AboutSection() {
             viewport={{ once: true }}
           >
             <motion.img 
-              src="/Screenshot 2025-08-01 at 12.58.03 PM_1754071305559.png" 
+              src="/team.jpg" 
+              alt="King Barber Shop team"
               className="rounded-3xl shadow-2xl animate-float w-full h-auto object-cover"
               whileHover={{ scale: 1.02 }}
               transition={{ duration: 0.3 }}
               onError={(e) => {
                 console.log("Team photo failed to load:", e.currentTarget.src);
-                // Try fallback image
-                e.currentTarget.src = "https://images.unsplash.com/photo-1585747860715-2ba37e788b70?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600";
               }}
               onLoad={() => console.log("Team photo loaded successfully")}
             />

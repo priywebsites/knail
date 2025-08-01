@@ -3,25 +3,25 @@ import { motion } from "framer-motion";
 const workItems = [
   {
     title: "Artistic Hair Design",
-    image: "/Screenshot 2025-08-01 at 12.49.36 PM_1754070844447.png"
+    image: "/work1.jpg"
   },
   {
     title: "Crown Fade Style", 
-    image: "/Screenshot 2025-08-01 at 12.50.01 PM_1754070844448.png"
+    image: "/work2.jpg"
   },
   {
     title: "Classic Professional Cut",
-    image: "/Screenshot 2025-08-01 at 12.50.31 PM_1754070844450.png"
+    image: "/work3.jpg"
   },
   {
     title: "Precision Neck Art",
-    image: "/Screenshot 2025-08-01 at 12.51.21 PM_1754070844450.png"
+    image: "/work4.jpg"
   }
 ];
 
 export default function WorkSection() {
   return (
-    <section id="work" className="py-20 bg-premium-black">
+    <section id="work" className="py-20 bg-gradient-to-b from-pure-white to-luxury-gray">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <motion.div 
           className="text-center mb-16"
@@ -44,7 +44,7 @@ export default function WorkSection() {
             Our <span className="accent-shine text-wave">Masterwork</span>
           </motion.h2>
           <motion.p 
-            className="text-xl text-silver-gray max-w-2xl mx-auto"
+            className="text-xl text-text-light max-w-2xl mx-auto"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.2 }}

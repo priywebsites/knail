@@ -42,7 +42,7 @@ const services = [
 
 export default function ServicesSection() {
   return (
-    <section id="services" className="py-20 bg-luxury-gray">
+    <section id="services" className="py-20 bg-gradient-to-b from-pure-white to-light-gray">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <motion.div 
           className="text-center mb-16 scroll-reveal"
@@ -57,7 +57,7 @@ export default function ServicesSection() {
           >
             Our <span className="accent-shine">Premium</span> Services
           </motion.h2>
-          <p className="text-xl text-gray-300 max-w-2xl mx-auto">
+          <p className="text-xl text-text-light max-w-2xl mx-auto">
             Experience excellence with our expertly crafted grooming services
           </p>
         </motion.div>
@@ -68,7 +68,7 @@ export default function ServicesSection() {
             return (
               <motion.div
                 key={service.name}
-                className="service-card-hover bg-pure-white/5 backdrop-blur-sm border border-steel-gray/30 rounded-3xl p-8 text-center relative overflow-hidden"
+                className="service-card-hover bg-pure-white backdrop-blur-sm border border-steel-gray/20 rounded-3xl p-8 text-center relative overflow-hidden shadow-lg"
                 initial={{ opacity: 0, y: 50, rotateX: -15 }}
                 whileInView={{ opacity: 1, y: 0, rotateX: 0 }}
                 transition={{ duration: 0.8, delay: index * 0.15 }}
@@ -109,7 +109,7 @@ export default function ServicesSection() {
                 </motion.div>
                 
                 <motion.h3 
-                  className="text-2xl font-bold mb-4 text-pure-white"
+                  className="text-2xl font-bold mb-4 text-text-dark"
                   initial={{ opacity: 0, x: -20 }}
                   whileInView={{ opacity: 1, x: 0 }}
                   transition={{ duration: 0.6, delay: index * 0.15 + 0.4 }}
@@ -119,7 +119,7 @@ export default function ServicesSection() {
                 </motion.h3>
                 
                 <motion.p 
-                  className="text-silver-gray mb-6"
+                  className="text-text-light mb-6"
                   initial={{ opacity: 0 }}
                   whileInView={{ opacity: 1 }}
                   transition={{ duration: 0.6, delay: index * 0.15 + 0.5 }}
